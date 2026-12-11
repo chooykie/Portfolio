@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Leonie – Creative Portfolio 2027. Digital Design, Grafik, 3D und kreative Experimente.">
+  <title>THE CREATIVE QUEST — Leonie</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="scanlines" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#start" aria-label="Zur Startseite">LC<span>_</span>QUEST</a>
+    <div class="top-status"><span class="status-dot"></span> PORTFOLIO BUILD 2027</div>
+    <button class="sound-toggle" id="soundToggle" type="button" aria-pressed="false">♫ SOUND: OFF</button>
+  </header>
+
+  <main>
+    <section class="hero screen" id="start">
+      <div class="hero-grid"></div>
+      <div class="hero-topline"><span>PLAYER 01</span><span>CREATIVE MODE: ON</span><span>GERMANY · 2027</span></div>
+      <div class="hero-content">
+        <p class="eyebrow">WELCOME TO MY LITTLE UNIVERSE</p>
+        <h1>THE CREATIVE<br><span>QUEST</span><i>®</i></h1>
+        <p class="hero-sub">A little world full of ideas, experiments<br>and creative chaos.</p>
+        <a class="start-button" href="#about"><span class="play-icon">▶</span> START GAME <span class="button-arrow">↗</span></a>
+        <p class="press-start">↓ SCROLL TO EXPLORE · NO CONTROLLER NEEDED</p>
+      </div>
+      <div class="pixel-sun" aria-hidden="true"></div>
+      <div class="pixel-planet" aria-hidden="true">✦</div>
+      <div class="hero-character" aria-label="Pixel character decoration">
+        <div class="character-head"><span class="eye"></span><span class="eye"></span><span class="blush"></span></div>
+        <div class="character-body">✿</div><div class="character-shadow"></div>
+      </div>
+      <div class="hero-bottom"><span>HP <b>100%</b></span><span>CREATIVITY <b>∞</b></span><span>STATUS <b>READY</b></span></div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="section-kicker">LEVEL 01 <span>— MEET THE PLAYER</span></div>
+      <div class="about-layout">
+        <div>
+          <p class="tiny-label">CHARACTER PROFILE / 001</p>
+          <h2>Hi, I'm<br><span class="gradient-text">Leonie.</span></h2>
+          <p class="intro-copy">I like turning ideas into things you can see, use, explore or simply enjoy. Somewhere between digital design, technology and hands-on creativity, that's where I feel at home.</p>
+          <p class="body-copy">Ich bin eine kreative und neugierige Gestalterin mit einem technischen Hintergrund. Mich begeistert es, eigene Konzepte zu entwickeln und ihnen visuell eine Form zu geben – digital, analog und manchmal irgendwo dazwischen.</p>
+          <a class="text-link" href="#contact">LET'S CONNECT <span>↗</span></a>
+        </div>
+        <div class="profile-card">
+          <div class="card-bar"><span>PLAYER.EXE</span><span>□ ×</span></div>
+          <div class="avatar-slot"><img src="assets/images/avatar.png" alt="Dein Porträt oder Avatar" onerror="this.style.display='none';this.nextElementSibling.style.display='grid'"><span class="avatar-placeholder">ADD<br>YOUR<br>AVATAR</span></div>
+          <div class="profile-name">LEONIE <span>LV. 24</span></div>
+          <div class="stat"><label>CREATIVITY</label><div><i style="width:92%"></i></div><b>92</b></div>
+          <div class="stat"><label>CURIOUSITY</label><div><i style="width:98%"></i></div><b>98</b></div>
+          <div class="stat"><label>PIXEL ENERGY</label><div><i style="width:85%"></i></div><b>85</b></div>
+          <p class="profile-note">SPECIAL SKILL: MAKING IDEAS REAL ✦</p>
+        </div>
+      </div>
+      <div class="ticker"><span>DESIGN THINKING ✳ VISUAL STORYTELLING ✳ DIGITAL WORLDS ✳ HANDMADE THINGS ✳ DESIGN THINKING ✳</span></div>
+    </section>
+
+    <section class="section projects-section" id="projects">
+      <div class="section-kicker">LEVEL 02 <span>— SELECT YOUR MISSION</span></div>
+      <div class="section-heading">
+        <div><p class="tiny-label">QUEST LOG / ALL PROJECTS</p><h2>Choose your<br><span class="gradient-text">adventure.</span></h2></div>
+        <p class="heading-note">Every project has a story.<br>Click a card to open its mission file.</p>
+      </div>
+      <div class="filter-row" id="filters">
+        <button class="filter active" data-filter="all">ALL QUESTS <span>✦</span></button>
+        <button class="filter" data-filter="digital">DIGITAL</button>
+        <button class="filter" data-filter="graphic">GRAPHIC</button>
+        <button class="filter" data-filter="art">CREATIVE ARTS</button>
+        <button class="filter" data-filter="3d">3D / EXPERIMENTS</button>
+      </div>
+      <div class="project-grid" id="projectGrid">
+        <!-- Projects are loaded from projects.js. Replace placeholder images in assets/images/. -->
+      </div>
+      <p class="empty-note" id="emptyNote" hidden>No quests in this category yet. Check back soon!</p>
+    </section>
+
+    <section class="section skills-section" id="skills">
+      <div class="section-kicker">LEVEL 03 <span>— MY INVENTORY</span></div>
+      <h2>Tools & <span class="gradient-text">power-ups.</span></h2>
+      <p class="body-copy narrow">A small inventory of tools I have worked with. Add or remove skills to keep this list honest and up to date.</p>
+      <div class="inventory">
+        <div class="inventory-item"><span class="item-icon">✎</span><div><b>DESIGN & VISUALS</b><small>Layout · Typography · Visual concepts</small></div><span class="item-tag">EQUIPPED</span></div>
+        <div class="inventory-item"><span class="item-icon">⌘</span><div><b>WEB & DIGITAL</b><small>HTML · CSS · JavaScript · WordPress</small></div><span class="item-tag">EQUIPPED</span></div>
+        <div class="inventory-item"><span class="item-icon">◇</span><div><b>3D & EXPERIMENTS</b><small>Blender · 3D concepts</small></div><span class="item-tag">EQUIPPED</span></div>
+        <div class="inventory-item"><span class="item-icon">✿</span><div><b>MAKING THINGS</b><small>Mixed media · Textile · Handmade</small></div><span class="item-tag">EQUIPPED</span></div>
+      </div>
+      <p class="disclaimer">* Skill levels are not scores – just a playful game interface.</p>
+    </section>
+
+    <section class="section resume-section" id="resume">
+      <div class="section-kicker">BONUS LEVEL <span>— PLAYER HISTORY</span></div>
+      <div class="resume-card">
+        <div><p class="tiny-label">SAVE FILE / CV</p><h2>My journey<br>so far<span class="gradient-text">.</span></h2><p class="body-copy">Ein kurzer Überblick über meinen bisherigen Weg, meine Ausbildung und Erfahrungen.</p></div>
+        <div class="resume-details">
+          <div><span>NOW</span><b>1BKFH · Technische Physik</b><small>Steinbeis-Schule · voraussichtlicher Abschluss 2027</small></div>
+          <div><span>BEFORE</span><b>Webentwicklung & Gestaltung</b><small>Praktische Erfahrungen mit Websites, Frontend und digitalen Projekten</small></div>
+          <div><span>NEXT QUEST</span><b>Duales Studium Mediendesign</b><small>Looking for the next creative challenge.</small></div>
+          <a class="download-button" href="assets/lebenslauf.pdf" target="_blank" rel="noopener">↗ OPEN CV (PDF)</a>
+        </div>
+      </div>
+      <p class="disclaimer">Replace the sample text with your exact dates, qualifications and experience. Only include facts you can document.</p>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="contact-stars">✦　✧　✦</div>
+      <p class="tiny-label">FINAL LEVEL / ENDLESS POSSIBILITIES</p>
+      <h2>Have a quest<br>for me<span>?</span></h2>
+      <p>Thanks for exploring my little universe.</p>
+      <a class="start-button" href="mailto:DEINE-EMAIL@BEISPIEL.DE">SAY HELLO <span class="button-arrow">↗</span></a>
+      <div class="contact-links"><a href="mailto:DEINE-EMAIL@BEISPIEL.DE">EMAIL</a><a href="assets/lebenslauf.pdf">CV / PDF</a><a href="#start">BACK TO TOP ↑</a></div>
+      <footer>© 2027 LEONIE · MADE WITH CURIOSITY & TOO MANY OPEN TABS.</footer>
+    </section>
+  </main>
+
+  <dialog class="project-dialog" id="projectDialog">
+    <button class="dialog-close" id="dialogClose" aria-label="Schließen">×</button>
+    <div id="dialogContent"></div>
+  </dialog>
+  <div class="toast" id="toast" role="status">SECRET FOUND! +10 CREATIVITY ✦</div>
+  <script src="projects.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
